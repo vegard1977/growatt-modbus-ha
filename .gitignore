@@ -1,0 +1,14 @@
+# Backup and unsanitized flows
+flows (1).json
+
+# Advantec proprietary documentation and apps
+*.pdf
+router appz/
+
+# Environment files with credentials
+.env
+*.env
+
+# OS clutter
+.DS_Store
+Thumbs.db
